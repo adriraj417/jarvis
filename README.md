@@ -37,7 +37,7 @@ A voice-controlled AI assistant built with Python that can listen to your comman
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/jarvis-ai-assistant.git
+git clone https://github.com/adriraj417/jarvis-ai-assistant.git
 cd jarvis-ai-assistant
 ```
 
